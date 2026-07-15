@@ -1,0 +1,7 @@
+SSID,BSSID,Signal,Channel,Security,Status,Risk_Score,AP_Count,Signal_Fluctuation,Signal_History,Random_Forest,KNN,Isolation_Forest,Meta_Model,Meta_Confidence,Est_Distance_m,RAIM_Flagged,Temporally_Unstable,XAI_JSON,Fingerprint_Similarity,Reason
+ro3,76:f0:fa:35:04:4a:,-26,5180000,WPA2,✅ Safe,20,1,1,"[-26, -26, -25, -25, -26, -26, -26, -26, -26, -26]",N/A,N/A,N/A,N/A,N/A,0.26,False,False,"{""rules"": [{""factor"": ""Physically implausible proximity"", ""points"": 15}], ""meta"": [], ""rf_features"": [[""RSSI Signal Spike / Attenuation"", -26.0], [""Channel Congestion Overlap"", 25.0], [""Unencrypted Open Portal Flag"", -20.0], [""Multi-AP MAC Spoofing Density"", 0], [""Temporal Signal Fluctuation Variance"", 4]]}",100,"Physically implausible proximity (~0.26m by path-loss model), ML error: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- Security_enc
+Feature names seen at fit time, yet now missing:
+- Security
+"
