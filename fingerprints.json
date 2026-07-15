@@ -1,0 +1,58 @@
+{
+    "FTTH": {
+        "SSID": "FTTH",
+        "BSSID": "4c:ae:1c:4b:7a:83:",
+        "Channel": 2412000,
+        "Security": "WPA2",
+        "Vendor": "Unknown",
+        "Average_RSSI": -55,
+        "Min_RSSI": -55,
+        "Max_RSSI": -55,
+        "Samples": 1,
+        "Signal_Stability": "Learning",
+        "First_Seen": "2026-07-14T15:10:53.592244",
+        "Last_Seen": "2026-07-14T15:10:53.592256"
+    },
+    "Raj": {
+        "SSID": "Raj",
+        "BSSID": "4c:ae:1c:4b:7a:7f:",
+        "Channel": 5180000,
+        "Security": "WPA2",
+        "Vendor": "Unknown",
+        "Average_RSSI": -69,
+        "Min_RSSI": -69,
+        "Max_RSSI": -69,
+        "Samples": 1,
+        "Signal_Stability": "Learning",
+        "First_Seen": "2026-07-14T15:10:53.595352",
+        "Last_Seen": "2026-07-14T15:10:53.595358"
+    },
+    "Airtel_bhav_6403": {
+        "SSID": "Airtel_bhav_6403",
+        "BSSID": "2c:c1:f4:bc:70:a9:",
+        "Channel": 5240000,
+        "Security": "WPA2",
+        "Vendor": "Unknown",
+        "Average_RSSI": -75,
+        "Min_RSSI": -75,
+        "Max_RSSI": -75,
+        "Samples": 2,
+        "Signal_Stability": "Very Stable",
+        "First_Seen": "2026-07-14T15:10:53.597662",
+        "Last_Seen": "2026-07-14T15:10:53.601584"
+    },
+    "ro3": {
+        "SSID": "ro3",
+        "BSSID": "76:f0:fa:35:04:4a:",
+        "Channel": 5180000,
+        "Security": "WPA2",
+        "Vendor": "Unknown",
+        "Average_RSSI": -47,
+        "Min_RSSI": -47,
+        "Max_RSSI": -47,
+        "Samples": 1,
+        "Signal_Stability": "Learning",
+        "First_Seen": "2026-07-15T18:48:33.723277",
+        "Last_Seen": "2026-07-15T18:48:33.723291"
+    }
+}
